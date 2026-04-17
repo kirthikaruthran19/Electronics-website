@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>place</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assest/css/style.css">
+    <link rel="stylesheet" href="./assest/css/output.css">
+    <style>
+        body {
+            font-family: " Comme", sans-serif;
+
+            @keyframes fadeUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(25px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--Top section-->
+    <section class=" py-6 ">
+        <div class="bg-teal-600 text-white text-center text-xs md:text-sm py-2">
+            SUMMER SALE IS BACK! GET UPTO 40% DISCOUNT ON HEADPHONES!
+        </div>
+
+        <!-- Header section-->
+        <header class="flex items-center justify-between px-4 md:px-10 py-4 bg-white shadow-sm">
+
+            <!-- Logo -->
+            <a href="./index.html">
+                <div class="flex items-center justify-center">
+                    <img src="./assest/images/logo.png"
+                        class="w-24 sm:w-20 md:w-32 lg:w-40 h-auto transition-all duration-300 hover:scale-110 hover:drop-shadow-lg animate-pulse "
+                        alt="Logo">
+                </div>
+            </a>
+
+            <button class="flex gap-8 md:hidden" onclick="toggleMenu()">☰</button>
+            <ul id="menu" class="hidden md:flex gap-6 text-black-900">
+                <a href="./categories.html">
+                    <li class="hover:text-teal-600 hover:underline cursor-pointer transition">CATEGORIES</li>
+                </a>
+                <a href="./aboutus.html">
+                    <li class="hover:text-teal-600 hover:underline cursor-pointer transition">ABOUT US</li>
+                </a>
+            </ul>
+
+            <!-- Right side-->
+            <div class="flex items-center gap-3">
+
+                <!-- mobile responsive -->
+                <div class="hidden md:flex items-center border-2 border-teal-500 rounded-full px-3 py-1">
+                    <input type="text" id="search" placeholder="Search..." class=" outline-none bg-transparent"
+                        onfocus="this.placeholder='Earbuds'" onblur="this.placeholder='Search...'" />
+
+                    <img src="./assest/images/search home.png" alt="Product" class="w-full h-full object-cover" />
+
+                </div>
+
+                <!-- Icons -->
+                <div class="flex items-center gap-3">
+                    <a href="./mycart.html"><img src="./assest/images/cart home.png"
+                            class="w-6 h-6 cursor-pointer hover:scale-110 transition"></a>
+                    <img src="./assest/images/user home.png" class="w-6 h-6 cursor-pointer hover:scale-110 transition">
+                </div>
+
+            </div>
+        </header>
+
+        <section class=" py-12 px-4">
+            <div class="max-w-5xl mx-auto">
+
+                <p class="text-black-900 text-base  md:text-xl lg:text-2xl leading-relaxed">
+                    SR TECH works to ensure that your privacy is protected when using our website.
+                    We have a policy setting out how your personal data will be processed and protected.
+                    Applicable law and our practices change over time. If we decide to update our Policy,
+                    we will post the changes on this site. You should check this page from time to time
+                    to ensure that you are happy with any changes.
+                </p>
+                <p class="text-black-900 text-base  md:text-xl lg:text-2xl  leading-relaxed">
+                    Your Personal Data
+                </p>
+                <p class="text-black-900 text-base  md:text-xl  lg:text-2xl  leading-relaxed mt-3">
+                    In providing your personal data, you consent to us using the data collected
+                    in order to meet our commitments to you and to provide you with the service
+                    you expect. We need your data for the following purposes:
+                </p>
+                <!-- List -->
+                <ul
+                    class="space-y-4 text-black-900 text-base  sm:text-lg  md:text-xl  lg:text-2xl  leading-relaxed list-disc pl-5 mt-3">
+
+                    <li>
+                        To create your personal account at Sonee Sports (i.e. your name and email address).
+                    </li>
+
+                    <li>
+                        To validate that you are of legal age for shopping online (i.e. date of birth).
+                    </li>
+
+                    <li>
+                        To process your orders through our website (i.e. your name, postal address, and mode of
+                        payment).
+                    </li>
+
+                    <li>
+                        To send you marketing offers such as newsletters and latest sports Sonee affiliated events (i.e.
+                        your name and email address).
+                    </li>
+
+                    <li>
+                        To update and contact you in the event of any problems with the delivery of your items (i.e.
+                        contact
+                        number, address).
+                    </li>
+
+                    <li>
+                        To answer your queries and to inform you of important updates (i.e. your email address).
+                    </li>
+
+                    <li>
+                        To notify winners in competitions arranged online (i.e. your email address, name, home address
+                        and
+                        telephone number).
+                    </li>
+
+                    <li>
+                        To analyze your personal data to provide relevant marketing offers and information (i.e. name,
+                        buying habits).
+                    </li>
+
+                </ul>
+                <p class="text-black-900 text-base  md:text-xl lg:text-2xl  leading-relaxed mt-3">
+                    We will only keep your data for as long as necessary to carry out our services to you
+                    and for as long as we are required by the Maldivian laws. After this, your personal
+                    data will be deleted. We cannot remove your data when there is a legal storage
+                    requirement, such as for taxation purposes or anything legally important held by
+                    the Maldivian Laws. User Profile Image Upload - Sonee Sports Mobile App
+                </p>
+                <p class="text-black-900 text-base  md:text-xl lg:text-2xl leading-relaxed mt-3">
+                    At Sonee Sports Mobile App, we are committed to safeguarding the privacy of our users.
+                    This Privacy Policy outlines how we collect, use, disclose, and protect your personal
+                    information, particularly concerning user profile image uploads. By using our services
+                    and uploading your profile image, you agree to the terms outlined in this policy.
+                    Information We Collect:When you upload a profile image on Sonee Sports, we may collect
+                    the following information.We will only keep your data for as long as necessary to carry
+                    out our services to you and for as long as we are required by the laws.
+                </p>
+
+
+            </div>
+        </section>
+
+        <!--footer section-->
+        <footer class="bg-black text-gray-300 py-10 px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 animate-fadeIn">
+
+                <!-- Discover -->
+                <div>
+                    <h3 class="text-white text-lg mb-4">DISCOVER</h3>
+                    <ul class="space-y-2">
+                        <li><a href="./contact.html"
+                                class="text-xl font-semibold hover:text-amber-500 transition duration-300">Delivery
+                                Terms</a></li>
+                        <li><a href="./contact.html"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Contact
+                                Us</a></li>
+                        <li><a href="./place.html" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">How
+                                to Place Order</a>
+                        </li>
+                        <li><a href="./policy.html"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Privacy
+                                Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Continue Shopping -->
+                <div>
+                    <h3 class="text-white text-lg  mb-4">CONTINUE SHOPPING</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Small
+                                Gadgets</a></li>
+                        <li><a href="#"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Gaming</a>
+                        </li>
+                        <li><a href="#"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Smart
+                                Watch</a></li>
+                        <li><a href="#"
+                                class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Headphones</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-white text-lg  mb-4">S.T.TECH</h3>
+                    <p class=" text-xl font-semibold mt-2">No.5, South Fairlands,<br>Yercaud Main Road,
+                        Salem,<br>Tamilnadu</p>
+                    <p class=" text-xl font-semibold mt-2">+91 90000 90101<br>+91 92102 54879</p>
+                    <p class=" text-xl font-semiboldmt-2">info@srtech.com</p>
+                </div>
+            </div>
+            <div class="border-b border-gray-300 my-4"></div>
+            <!-- Social Icons -->
+            <div class="flex justify-center space-x-6 mt-8 text-2xl">
+
+                <a href="#" class="text-white-900 hover:text-blue-500"><i class="fab fa-twitter text-3xl"></i></a>
+                <a href="#" class="text-white-900 hover:text-blue-700"><i class="fab fa-facebook text-3xl"></i></a>
+                <a href="#" class="text-white-900 hover:text-pink-500"><i class="fab fa-instagram text-3xl"></i></a>
+                <a href="#" class="text-white-900 hover:text-red-600"><i class="fab fa-youtube text-3xl"></i></a>
+                <a href="#" class="text-whitw-900 hover:text-blue-600"><i class="fab fa-linkedin text-3xl"></i></a>
+                <a href="#" class="text-white-900 hover:text-black"><i class="fab fa-tiktok text-3xl"></i></a>
+
+            </div>
+
+            <!-- Copyright -->
+            <p class="text-center text-xl text-white-900 mt-6 animate-fadeIn delay-500">
+                S.T. TECH © 2020. All Rights Reserved.
+            </p>
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <script>
+            function toggleMenu() {
+                document.getElementById("menu").classList.toggle("hidden");
+            }
+        </script>
+</body>
+
+</html>

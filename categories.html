@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assest/css/output.css">
+    <style>
+        body {
+            font-family: " Comme", sans-serif;
+
+        }
+    </style>
+</head>
+
+<body>
+    <!--Top section-->
+    <section class=" py-6 ">
+        <div class="bg-teal-600 text-white text-center text-xs md:text-sm py-2">
+            SUMMER SALE IS BACK! GET UPTO 40% DISCOUNT ON HEADPHONES!
+        </div>
+
+        <!-- Header section-->
+        <header class="flex items-center justify-between px-4 md:px-10 py-4 bg-white shadow-sm">
+
+            <!-- Logo -->
+            <div class="flex items-center justify-center">
+                <a href="./index.html"><img src="./assest/images/logo.png"
+                        class="w-24 sm:w-20 md:w-32 lg:w-40 h-auto transition-all duration-300 hover:scale-110 hover:drop-shadow-lg animate-pulse "
+                        alt="Logo"></a>
+            </div>
+
+            <button class="flex gap-8 md:hidden" onclick="toggleMenu()">☰</button>
+            <ul id="menu" class="hidden md:flex gap-6 text-black-900">
+                <a href="./categories.html">
+                    <li class="hover:text-teal-600 hover:underline cursor-pointer transition">CATEGORIES</li>
+                </a>
+                <a href="./aboutus.html"><li class="hover:text-teal-600 hover:underline cursor-pointer transition">ABOUT US</li>
+            </ul></a>
+
+            <!-- Right side-->
+            <div class="flex items-center gap-3">
+
+                <!-- mobile responsive -->
+                <div class="hidden md:flex items-center border-2 border-teal-500 rounded-full px-3 py-1">
+                    <input type="text" id="search" placeholder="Search..." class=" outline-none bg-transparent"
+                        onfocus="this.placeholder='Earbuds'" onblur="this.placeholder='Search...'" />
+
+                    <img src="./assest/images/search home.png" alt="Product" class="w-full h-full object-cover" />
+
+                </div>
+
+                <!-- Icons -->
+                <div class="flex items-center gap-3">
+                    <a href="./mycart.html"><img src="./assest/images/cart home.png" class="w-6 h-6 cursor-pointer hover:scale-110 transition"></a>
+                    <img src="./assest/images/user home.png" class="w-6 h-6 cursor-pointer hover:scale-110 transition">
+                </div>
+
+            </div>
+
+
+        </header>
+    </section>
+    <!--Gadgets section-->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+
+        <!-- categorey -->
+        <div class="flex items-center  mb-8">
+            <h2 class="text-3xl md:text-3xl lg:text-4xl  font-bold">
+                Gadgets
+            </h2>
+            <img src="./assest/images/arrow icon.png"
+                class="w-7 h-7 cursor-pointer hover:translate-x-2 transition duration-300">
+        </div>
+        <!-- grid wrapper -->
+        <div class="space-y-8">
+            <!-- 5 image section -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+                <!-- ITEM -->
+                <a href="./headphones.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/headphone cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3 text-2xl font-medium">Headphones</p>
+                </div></a>
+
+                <a href="./smartwatch.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/smartwatch cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3 text-2xl  font-medium">Smart Watch</p>
+                </div></a>
+
+                <a href="./earbuds.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/earbuds cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Earbuds</p>
+                </div></a>
+
+                <a href="./tablets.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/tablets cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Tablets</p>
+                </div></a>
+
+                <a href="./appleipad.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="././assest/images/apple ipad cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Apple Ipad</p>
+                </div></a>
+
+            </div>
+
+            <!--2nd row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+                <a href="./speaker.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/speaker cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Speakers</p>
+                </div></a>
+
+                <a href="./robot.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/robots cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Robots</p>
+                </div></a>
+
+                <a href="./accessories.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/access cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Accessories</p>
+                </div></a>
+
+                <a href="./ps4games.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/power bank cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Power Bank</p>
+                </div></a>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Popular brands-->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <!-- categorey -->
+        <div class="flex items-center  mb-8">
+            <h2 class="text-3xl md:text-3xl lg:text-4xl font-bold">
+                Popular Brands
+            </h2>
+            <img src="./assest/images/arrow icon.png"
+                class="w-7 h-7 cursor-pointer hover:translate-x-2 transition duration-300">
+        </div>
+        <!-- grid wrapper-->
+        <div class="space-y-8">
+
+            <!-- 5 image section -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+                <!-- ITEM -->
+                <a href="./headphones.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/anker cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Anker</p>
+                </div></a>
+
+                <a href="./smartwatch.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/apple cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Apple</p>
+                </div></a>
+
+                <a href="./earbuds.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/xiaomi cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Xiaomi</p>
+                </div></a>
+
+                <a href="./tablets.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/samsung cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Samsung</p>
+                </div></a>
+
+                <a href="./speaker.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="././assest/images/jbl cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">JBL</p>
+                </div></a>
+
+            </div>
+
+            <!--2nd row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+
+                <a href="./robot.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/oneplus cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Oneplus</p>
+                </div></a>
+
+               <a href="./accessories.html"> <div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/sony cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Sony</p>
+                </div></a>
+
+               <a href="./ps4games.html"> <div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/others cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Others</p>
+                </div></a>
+
+            </div>
+        </div>
+
+    </section>
+    <!--Recommended section-->
+    <section class="max-w-7xl mx-auto px-4 py-10">
+        <!-- categorey -->
+        <div class="flex items-center  mb-8">
+            <h2 class="text-3xl md:text-3xl lg:text-4xl font-bold">
+                Recommended
+            </h2>
+            <img src="./assest/images/arrow icon.png"
+                class="w-7 h-7 cursor-pointer hover:translate-x-2 transition duration-300">
+        </div>
+        <!--grid wrapper-->
+        <div class="space-y-8">
+
+            <!-- 3 image section -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+                <!-- ITEM -->
+                <a href="./headphones.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/new arrivals cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">New Arrivals</p>
+                </div></a>
+
+                <a href="./smartwatch.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/best seller cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Best Seller</p>
+                </div></a>
+
+                <a href="./earbuds.html"><div class="text-center group">
+                    <div class="overflow-hidden ">
+                        <img src="./assest/images/super sale cate.png"
+                            class="w-full h-38 object-cover transition duration-300 group-hover:scale-110">
+                    </div>
+                    <p class="mt-3  text-2xl  font-medium">Super Sale</p>
+                </div></a>
+    </section>
+
+    <!--footer section-->
+    <footer class="bg-black text-gray-300 py-10 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 animate-fadeIn">
+
+            <!-- Discover -->
+            <div>
+                <h3 class="text-white text-lg mb-4">DISCOVER</h3>
+                <ul class="space-y-2">
+                    <li><a href="./delivery.html" class="text-xl font-semibold hover:text-amber-500 transition duration-300">Delivery
+                            Terms</a></li>
+                    <li><a href="./contact.html" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Contact
+                            Us</a></li>
+                    <li><a href="./place.html" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">How
+                            to Place Order</a>
+                    </li>
+                    <li><a href="./policy.html" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Privacy
+                            Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Continue Shopping -->
+            <div>
+                <h3 class="text-white text-lg  mb-4">CONTINUE SHOPPING</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Small
+                            Gadgets</a></li>
+                    <li><a href="#"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Gaming</a>
+                    </li>
+                    <li><a href="#" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Smart
+                            Watch</a></li>
+                    <li><a href="#"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Headphones</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-white text-lg  mb-4">S.T.TECH</h3>
+                <p class=" text-xl font-semibold mt-2">No.5, South Fairlands,<br>Yercaud Main Road,
+                    Salem,<br>Tamilnadu</p>
+                <p class=" text-xl font-semibold mt-2">+91 90000 90101<br>+91 92102 54879</p>
+                <p class=" text-xl font-semiboldmt-2">info@srtech.com</p>
+            </div>
+        </div>
+        <div class="border-b border-gray-300 my-4"></div>
+        <!-- Social Icons -->
+        <div class="flex justify-center space-x-6 mt-8 text-2xl">
+
+            <a href="#" class="text-white-900 hover:text-blue-500"><i class="fab fa-twitter text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-blue-700"><i class="fab fa-facebook text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-pink-500"><i class="fab fa-instagram text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-red-600"><i class="fab fa-youtube text-3xl"></i></a>
+            <a href="#" class="text-whitw-900 hover:text-blue-600"><i class="fab fa-linkedin text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-black"><i class="fab fa-tiktok text-3xl"></i></a>
+
+        </div>
+
+        <!-- Copyright -->
+        <p class="text-center text-xl text-white-900 mt-6 animate-fadeIn delay-500">
+            S.T. TECH © 2020. All Rights Reserved.
+        </p>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("hidden");
+        }
+    </script>
+</body>
+
+</html>

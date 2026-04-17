@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assest/css/output.css">
+    <style>
+        body {
+            font-family: " Comme", sans-serif;
+
+        }
+
+        /* overlap animation*/
+        @keyframes fadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* first image*/
+        @keyframes slideRight {
+            from {
+                opacity: 0;
+                transform: translate(60px, -50%);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(0, -50%);
+            }
+        }
+
+        .animate-slideRight {
+            animation: slideRight 0.8s ease forwards;
+        }
+
+
+        /*vision page*/
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translate(-40px, -50%);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(0, -50%);
+            }
+        }
+
+        .animate-slideLeft {
+            animation: slideLeft 0.8s ease forwards;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Top section-->
+    <section class=" py-6 ">
+        <div class="bg-teal-600 text-white text-center text-xs md:text-sm py-2">
+            SUMMER SALE IS BACK! GET UPTO 40% DISCOUNT ON HEADPHONES!
+        </div>
+
+        <!-- Header section-->
+        <header class="flex items-center justify-between px-4 md:px-10 py-4 bg-white shadow-sm">
+
+            <!-- Logo -->
+            <div class="flex items-center justify-center">
+                <a href="./index.html"><img src="./assest/images/logo.png"
+                        class="w-24 sm:w-20 md:w-32 lg:w-40 h-auto transition-all duration-300 hover:scale-110 hover:drop-shadow-lg animate-pulse "
+                        alt="Logo"></a>
+            </div>
+
+            <button class="flex gap-8 md:hidden" onclick="toggleMenu()">☰</button>
+            <ul id="menu" class="hidden md:flex gap-6 text-black-900">
+                <a href="./categories.html">
+                    <li class="hover:text-teal-600 hover:underline cursor-pointer transition">CATEGORIES</li>
+                </a>
+                <a href="./aboutus.html">
+                    <li class="hover:text-teal-600 hover:underline cursor-pointer transition">ABOUT US</li>
+                </a>
+            </ul>
+
+            <!-- Right side-->
+            <div class="flex items-center gap-3">
+
+                <!-- mobile responsive -->
+                <div class="hidden md:flex items-center border-2 border-teal-500 rounded-full px-3 py-1">
+                    <input type="text" id="search" placeholder="Search..." class=" outline-none bg-transparent"
+                        onfocus="this.placeholder='Earbuds'" onblur="this.placeholder='Search...'" />
+
+                    <img src="./assest/images/search home.png" alt="Product" class="w-full h-full object-cover" />
+
+                </div>
+
+                <!-- Icons -->
+                <div class="flex items-center gap-3">
+                    <a href="./mycart.html"><img src="./assest/images/cart home.png"
+                            class="w-6 h-6 cursor-pointer hover:scale-110 transition"></a>
+                    <img src="./assest/images/user home.png" class="w-6 h-6 cursor-pointer hover:scale-110 transition">
+                </div>
+
+            </div>
+        </header>
+    </section>
+    <!--zig zag overlay section-->
+    <!--story section 1-->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="max-w-6xl mx-auto relative overflow-hidden">
+
+            <!-- Image -->
+            <img src="./assest/images/about us 1.png" class="
+        w-full
+        h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px]
+
+        md:w-[60%] lg:w-[55%]
+
+        object-cover
+        rounded-lg
+        shadow-lg
+      " />
+
+            <!-- Content -->
+            <div class="
+      mt-5 sm:mt-6
+
+      /* ONLY tablet & above → overlap */
+      md:absolute md:top-1/2 md:left-[45%] md:-translate-y-1/2 md:w-[55%]
+      lg:left-[40%] lg:w-[60%]
+
+      bg-blue-100/30 backdrop-blur-lg
+      p-5 sm:p-6 md:p-8 lg:p-10
+      rounded-lg md:rounded-none
+      shadow-lg
+    ">
+
+                <h2 class="text-lg sm:text-xl md:text-xl lg:text-2xl font-semibold underline mb-3 sm:mb-4">
+                    STORY
+                </h2>
+
+                <p class="text-gray-800 text-sm sm:text-base md:text-[15px] lg:text-[17px] leading-relaxed">
+                    SR TECH is a private limited company that specializes in providing
+                    high-quality electronic goods to customers. We have been in business
+                    for 1 year and have established ourselves as a leading provider of
+                    electronic devices in the Tamilnadu.
+                </p>
+
+                <p class="mt-3 sm:mt-4 italic text-gray-700 text-sm sm:text-base">
+                    “Your best interests—always at the forefront of our thinking.”
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+    <!--mision section-->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="max-w-6xl mx-auto relative overflow-hidden">
+
+            <!-- Image -->
+            <img src="./assest/images/about us 2.png" class="
+        w-full
+        h-[220px] sm:h-[260px] md:h-[400px] lg:h-[450px]
+
+        md:w-[60%] lg:w-[55%]
+        md:ml-auto
+
+        object-cover
+        rounded-lg
+        shadow-lg
+        block
+      " />
+
+            <!-- Content -->
+            <div class="
+      mt-5 sm:mt-6
+
+     
+      relative w-full
+      bg-white
+      backdrop-blur-0
+      translate-y-0
+
+     
+      md:absolute md:top-1/2 md:left-0 md:-translate-y-1/2 md:w-[55%]
+      lg:w-[60%]
+
+      md:bg-blue-100/30
+      md:backdrop-blur-lg
+
+      p-5 sm:p-6 md:p-8 lg:p-12
+      rounded-lg md:rounded-none
+      shadow-md
+
+      /* animation only from md */
+      md:animate-slideLeft
+    ">
+
+                <h2 class="text-lg sm:text-xl md:text-xl lg:text-2xl font-semibold underline mb-3 sm:mb-4">
+                    MISSION
+                </h2>
+
+                <p class="text-gray-800 text-sm sm:text-base md:text-[15px] lg:text-[17px] leading-relaxed">
+                    Our mission at SR TECH is to provide our customers with the best possible
+                    experience when it comes to buying electronic goods. We are committed to
+                    offering high-quality products, exceptional customer service, and competitive
+                    pricing. Our goal is to be the go-to destination for electronic devices in
+                    the Tamilnadu.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- vision section -->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="max-w-6xl mx-auto relative overflow-hidden">
+
+            <!-- Image -->
+            <img src="./assest/images/about us 3.png" class="
+        w-full
+        h-[250px] sm:h-[300px] md:h-[400px] lg:h-[450px]
+
+        md:w-[60%] lg:w-[55%]
+
+        object-cover
+        rounded-lg
+        shadow-lg
+      " />
+
+            <!-- Content -->
+            <div class="
+      mt-5 sm:mt-6
+
+      /* ONLY tablet & above → overlap */
+      md:absolute md:top-1/2 md:left-[45%] md:-translate-y-1/2 md:w-[55%]
+      lg:left-[40%] lg:w-[60%]
+
+      bg-blue-100/30 backdrop-blur-lg
+      p-5 sm:p-6 md:p-8 lg:p-10
+      rounded-lg md:rounded-none
+      shadow-lg
+    ">
+
+                <h2 class="text-lg sm:text-xl md:text-xl lg:text-2xl font-semibold underline mb-3 sm:mb-4">
+                    STORY
+                </h2>
+
+                <p class="text-gray-800 text-sm sm:text-base md:text-[15px] lg:text-[17px] leading-relaxed">
+                    SR TECH is a private limited company that specializes in providing
+                    high-quality electronic goods to customers. We have been in business
+                    for 1 year and have established ourselves as a leading provider of
+                    electronic devices in the Tamilnadu.
+                </p>
+
+                <p class="mt-3 sm:mt-4 italic text-gray-700 text-sm sm:text-base">
+                    “Your best interests—always at the forefront of our thinking.”
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!--footer section-->
+    <footer class="bg-black text-gray-300 py-10 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 animate-fadeIn">
+
+            <!-- Discover -->
+            <div>
+                <h3 class="text-white text-lg mb-4">DISCOVER</h3>
+                <ul class="space-y-2">
+                    <li><a href="./delivery.html"
+                            class="text-xl font-semibold hover:text-amber-500 transition duration-300">Delivery
+                            Terms</a></li>
+                    <li><a href="./contact.html"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Contact
+                            Us</a></li>
+                    <li><a href="./place.html"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">How
+                            to Place Order</a>
+                    </li>
+                    <li><a href="./policy.html"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Privacy
+                            Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Continue Shopping -->
+            <div>
+                <h3 class="text-white text-lg  mb-4">CONTINUE SHOPPING</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Small
+                            Gadgets</a></li>
+                    <li><a href="#"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Gaming</a>
+                    </li>
+                    <li><a href="#" class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Smart
+                            Watch</a></li>
+                    <li><a href="#"
+                            class=" text-xl font-semibold hover:text-amber-500 transition duration-300">Headphones</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-white text-lg  mb-4">S.T.TECH</h3>
+                <p class=" text-xl font-semibold mt-2">No.5, South Fairlands,<br>Yercaud Main Road,
+                    Salem,<br>Tamilnadu</p>
+                <p class=" text-xl font-semibold mt-2">+91 90000 90101<br>+91 92102 54879</p>
+                <p class=" text-xl font-semiboldmt-2">info@srtech.com</p>
+            </div>
+        </div>
+        <div class="border-b border-gray-300 my-4"></div>
+        <!-- Social Icons -->
+        <div class="flex justify-center space-x-6 mt-8 text-2xl">
+
+            <a href="#" class="text-white-900 hover:text-blue-500"><i class="fab fa-twitter text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-blue-700"><i class="fab fa-facebook text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-pink-500"><i class="fab fa-instagram text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-red-600"><i class="fab fa-youtube text-3xl"></i></a>
+            <a href="#" class="text-whitw-900 hover:text-blue-600"><i class="fab fa-linkedin text-3xl"></i></a>
+            <a href="#" class="text-white-900 hover:text-black"><i class="fab fa-tiktok text-3xl"></i></a>
+
+        </div>
+
+        <!-- Copyright -->
+        <p class="text-center text-xl text-white-900 mt-6 animate-fadeIn delay-500">
+            S.T. TECH © 2020. All Rights Reserved.
+        </p>
+    </footer>
+
+
+
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("hidden");
+        }
+    </script>
+
+</body>
+
+</html>
